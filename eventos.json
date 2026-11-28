@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-28T07:49:57-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-11-28T13:49:29-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2364,6 +2364,31 @@
    "biogl": "debate o papel do gás na descarbonização: espaço para apresentar o BioGL como versão renovável e certificada do gás liquefeito",
    "aderencia": "Alta",
    "id": "21º-seminário-de-gás-natural-ibp-2027"
+  },
+  {
+   "nome": "AveSui América Latina 2026",
+   "tipo": "Feira",
+   "segmentos": [
+    "Agronegócio"
+   ],
+   "temas": [
+    "Descarbonização",
+    "Gás e energia"
+   ],
+   "inicio": "2026-10-27",
+   "fim": "2026-10-29",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "local": "Centro de Convenções e Eventos de Cascavel",
+   "preco": "Consulte o site oficial",
+   "gratuito": false,
+   "link": "https://avesui.com.br/",
+   "organizador": "Gessulli Agribusiness",
+   "lat": -24.96,
+   "lon": -53.46,
+   "biogl": "aviários e granjas que aquecem com GLP podem reduzir a pegada sem trocar equipamento",
+   "aderencia": "Média",
+   "id": "avesui-america-latina-2026"
   }
  ]
 }
