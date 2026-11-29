@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-29T07:49:30-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-11-29T13:49:30-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2389,6 +2389,33 @@
    "biogl": "aviários e granjas que aquecem com GLP podem reduzir a pegada sem trocar equipamento",
    "aderencia": "Média",
    "id": "avesui-america-latina-2026"
+  },
+  {
+   "nome": "Fiap 2026 – Fórum Internacional da Agropecuária",
+   "tipo": "Fórum",
+   "segmentos": [
+    "Agronegócio",
+    "Industrial"
+   ],
+   "temas": [
+    "Biocombustíveis",
+    "Descarbonização",
+    "Energia renovável"
+   ],
+   "inicio": "2026-06-18",
+   "fim": "2026-06-18",
+   "cidade": "Campo Grande",
+   "uf": "MS",
+   "local": "Campo Grande (com transmissão ao vivo pelo Canal Rural)",
+   "preco": "Inscrição pelo Agroagenda (valor não divulgado)",
+   "gratuito": false,
+   "link": "https://agroagenda.agr.br/eventos/fiap-2026-forum-internacional-da-agropecuaria-r9JO0G",
+   "organizador": "BR IN Eventos e Canal Rural, com correalização da Famasul",
+   "lat": -20.4697,
+   "lon": -54.6201,
+   "biogl": "Produtores e agroindústrias do MS que discutem etanol de milho e descarbonização podem conhecer o BioGL como gás renovável certificado para secagem e processos térmicos.",
+   "aderencia": "Média",
+   "id": "fiap-2026-forum-internacional-da-agropecuaria"
   }
  ]
 }
