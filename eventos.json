@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-29T13:49:30-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-11-30T07:49:30-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2416,6 +2416,84 @@
    "biogl": "Produtores e agroindústrias do MS que discutem etanol de milho e descarbonização podem conhecer o BioGL como gás renovável certificado para secagem e processos térmicos.",
    "aderencia": "Média",
    "id": "fiap-2026-forum-internacional-da-agropecuaria"
+  },
+  {
+   "nome": "Conferência Brasileira Clima & Carbono 2026",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Comercial",
+    "Industrial"
+   ],
+   "temas": [
+    "Descarbonização",
+    "ESG e certificação"
+   ],
+   "inicio": "2026-08-27",
+   "fim": "2026-08-28",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Memorial da América Latina",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://nbsbrazilalliance.org/conferencia-brasileira-clima-e-carbono-2026",
+   "organizador": "Aliança Brasil NBS",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "empresas que compram créditos de carbono podem cortar emissões de escopo 1 na origem trocando o GLP fóssil pelo BioGL certificado",
+   "aderencia": "Média",
+   "id": "conferencia-brasileira-clima-&-carbono-2026"
+  },
+  {
+   "nome": "Decarb Summit 2026 – O Imperativo Net Zero",
+   "tipo": "Summit",
+   "segmentos": [
+    "Comercial",
+    "Industrial"
+   ],
+   "temas": [
+    "Descarbonização",
+    "ESG e certificação"
+   ],
+   "inicio": "2026-02-05",
+   "fim": "2026-02-06",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Meliá Paulista",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://blueprintt.co/",
+   "organizador": "Blueprintt",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "líderes de net zero buscam reduções de escopo 1 imediatas, sem troca de equipamentos, como o BioGL",
+   "aderencia": "Alta",
+   "id": "decarb-summit-2026"
+  },
+  {
+   "nome": "Sustainable Foods Summit Latin America 2027",
+   "tipo": "Summit",
+   "segmentos": [
+    "Comercial",
+    "Industrial"
+   ],
+   "temas": [
+    "ESG e certificação",
+    "Descarbonização"
+   ],
+   "inicio": "2027-04-14",
+   "fim": "2027-04-15",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "São Paulo (local a confirmar)",
+   "preco": "Pago – consulte no site oficial",
+   "gratuito": false,
+   "link": "https://sustainablefoodssummit.com/lamerica/",
+   "organizador": "Ecovia Intelligence",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "indústrias de alimentos que usam gás em fornos e caldeiras podem reduzir a pegada de carbono dos produtos com o BioGL certificado ISCC PLUS",
+   "aderencia": "Média",
+   "id": "sustainable-foods-summit-latin-america-2027"
   }
  ]
 }
