@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-02T13:50:50-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-03T07:50:24-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -1478,7 +1478,7 @@
    "cidade": "Salvador",
    "uf": "BA",
    "local": "Centro de Convenções Salvador",
-   "link": "https://www.google.com/search?q=iBEM27+Salvador+2027",
+   "link": "https://www.ibemenergy.com/pt/",
    "organizador": "Austral",
    "lat": -12.97,
    "lon": -38.5,
@@ -2276,10 +2276,10 @@
    ],
    "inicio": "2027-04-01",
    "fim": "2027-04-30",
-   "dataAprox": "Data de 2027 ainda não divulgada. Edições anteriores: abril, em Brasília",
+   "dataAprox": "Data exata de 2027 ainda não divulgada. A eixos anunciou dois dias em abril, no Complexo Brasil 21, em Brasília",
    "cidade": "Brasília",
    "uf": "DF",
-   "local": "A confirmar",
+   "local": "Complexo Brasil 21",
    "preco": "Consulte no site oficial",
    "gratuito": false,
    "link": "https://eixos.com.br/gas-week-2027/",
@@ -2494,6 +2494,89 @@
    "biogl": "indústrias de alimentos que usam gás em fornos e caldeiras podem reduzir a pegada de carbono dos produtos com o BioGL certificado ISCC PLUS",
    "aderencia": "Média",
    "id": "sustainable-foods-summit-latin-america-2027"
+  },
+  {
+   "id": "gas-week-outlook-2027",
+   "nome": "Gas Week Outlook 2027",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Industrial",
+    "Comercial"
+   ],
+   "temas": [
+    "Gás e energia",
+    "Biogás e biometano",
+    "Descarbonização"
+   ],
+   "inicio": "2027-02-01",
+   "fim": "2027-02-28",
+   "dataAprox": "Data exata de 2027 ainda não divulgada. A eixos anunciou a edição para fevereiro, na Faria Lima, em São Paulo",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Região da Faria Lima (local a confirmar)",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://eixos.com.br/gas-week/",
+   "organizador": "Agência eixos",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "biogl": "Líderes do mercado de gás discutindo oferta e preços: espaço para apresentar o BioGL como opção renovável e certificada (ISCC PLUS) para clientes fora da rede.",
+   "aderencia": "Média"
+  },
+  {
+   "id": "gas-week-natal-2027",
+   "nome": "Gas Week Natal 2027",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Industrial",
+    "Comercial"
+   ],
+   "temas": [
+    "Gás e energia",
+    "Descarbonização",
+    "Biogás e biometano"
+   ],
+   "inicio": "2027-08-01",
+   "fim": "2027-08-31",
+   "dataAprox": "Data exata de 2027 ainda não divulgada. A eixos anunciou a etapa de agosto em Natal, com local a confirmar",
+   "cidade": "Natal",
+   "uf": "RN",
+   "local": "A confirmar",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://eixos.com.br/gas-week/",
+   "organizador": "Agência eixos",
+   "lat": -5.7945,
+   "lon": -35.211,
+   "biogl": "Etapa nordestina do mercado de gás: indústrias e distribuidoras da região conhecendo o BioGL certificado ISCC PLUS na mesma logística do GLP.",
+   "aderencia": "Alta"
+  },
+  {
+   "id": "bbc-brazil-2027-biomass-and-bioenergy-conference",
+   "nome": "BBC Brazil 2027 – Biomass and Bioenergy Conference",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Industrial",
+    "Agronegócio"
+   ],
+   "temas": [
+    "Biocombustíveis",
+    "Biogás e biometano",
+    "Resíduos e economia circular"
+   ],
+   "inicio": "2027-08-24",
+   "fim": "2027-08-27",
+   "cidade": "Sorocaba",
+   "uf": "SP",
+   "local": "Sorocaba (local a confirmar)",
+   "preco": "Inscrições abertas; valores promocionais até 31/12/2026, consulte no site",
+   "gratuito": false,
+   "link": "https://www.bbcbrazil.com.br/",
+   "organizador": "UFSCar (comitê organizador)",
+   "lat": -23.5015,
+   "lon": -47.4526,
+   "biogl": "Pesquisadores e indústria da bioenergia: vitrine técnica para o BioGL feito de matérias-primas renováveis com rastreabilidade ISCC PLUS.",
+   "aderencia": "Média"
   }
  ]
 }
