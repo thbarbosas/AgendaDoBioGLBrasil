@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-03T07:50:24-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-03T13:49:42-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2577,6 +2577,32 @@
    "lon": -47.4526,
    "biogl": "Pesquisadores e indústria da bioenergia: vitrine técnica para o BioGL feito de matérias-primas renováveis com rastreabilidade ISCC PLUS.",
    "aderencia": "Média"
+  },
+  {
+   "nome": "Bioconferência Cana 2026",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Agronegócio",
+    "Industrial"
+   ],
+   "temas": [
+    "Biocombustíveis",
+    "Descarbonização"
+   ],
+   "inicio": "2026-11-13",
+   "fim": "2026-11-13",
+   "cidade": "Recife",
+   "uf": "PE",
+   "local": "Recife Expo Center",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://www.even3.com.br/bioconferenciacana2026-785159/",
+   "organizador": "Pesquisadores da UFRPE e UFRRJ com o setor produtivo",
+   "lat": -8.05,
+   "lon": -34.88,
+   "biogl": "usinas e produtores de cana do Nordeste que querem descarbonizar o consumo de gás com combustível renovável certificado",
+   "aderencia": "Média",
+   "id": "bioconferência-cana-2026"
   }
  ]
 }
