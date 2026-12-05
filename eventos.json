@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-04T13:49:53-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-05T07:49:45-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2603,6 +2603,60 @@
    "biogl": "usinas e produtores de cana do Nordeste que querem descarbonizar o consumo de gás com combustível renovável certificado",
    "aderencia": "Média",
    "id": "bioconferência-cana-2026"
+  },
+  {
+   "nome": "ENIC 2026 – Encontro Nacional da Indústria da Construção",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Residencial",
+    "Comercial"
+   ],
+   "temas": [
+    "Construção sustentável",
+    "ESG e certificação",
+    "Descarbonização"
+   ],
+   "inicio": "2026-05-19",
+   "fim": "2026-05-21",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Distrito Anhembi",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://cbic.org.br/enic/",
+   "organizador": "CBIC – Câmara Brasileira da Indústria da Construção",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "construtoras e incorporadoras que precisam reduzir emissões e certificar empreendimentos",
+   "aderencia": "Média",
+   "id": "enic-2026"
+  },
+  {
+   "nome": "ENIC 2027 – Encontro Nacional da Indústria da Construção",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Residencial",
+    "Comercial"
+   ],
+   "temas": [
+    "Construção sustentável",
+    "ESG e certificação",
+    "Descarbonização"
+   ],
+   "inicio": "2027-05-11",
+   "fim": "2027-05-13",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Distrito Anhembi",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://cbic.org.br/enic/",
+   "organizador": "CBIC – Câmara Brasileira da Indústria da Construção",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "construtoras e incorporadoras que precisam reduzir emissões e certificar empreendimentos",
+   "aderencia": "Média",
+   "id": "enic-2027"
   }
  ]
 }
