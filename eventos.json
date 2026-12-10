@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-10T07:49:36-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-10T13:50:28-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2761,6 +2761,34 @@
    "biogl": "Cadeia de óleo e gás e distribuição de gás em Sergipe: o BioGL entra como opção de gás renovável certificado (ISCC PLUS) para indústrias e comércios atendidos por GLP.",
    "aderencia": "Média",
    "id": "sergipe-oil-&-gas-2027"
+  },
+  {
+   "id": "febrava-2027",
+   "nome": "Febrava 2027 – Feira Internacional de Refrigeração, Ar-Condicionado, Ventilação, Aquecimento e Tratamento do Ar",
+   "tipo": "Feira",
+   "segmentos": [
+    "Comercial",
+    "Residencial",
+    "Industrial"
+   ],
+   "temas": [
+    "Gás e energia",
+    "Descarbonização",
+    "Construção sustentável"
+   ],
+   "inicio": "2027-09-14",
+   "fim": "2027-09-17",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "São Paulo Expo",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://www.febrava.com.br/",
+   "organizador": "RX (Reed Exhibitions)",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "projetistas e gestores de aquecimento de água e climatização em hotéis, hospitais e condomínios que podem trocar o GLP fóssil pelo BioGL certificado",
+   "aderencia": "Média"
   }
  ]
 }
