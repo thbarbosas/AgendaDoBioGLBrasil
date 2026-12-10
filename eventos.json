@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-09T13:49:54-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-10T07:49:36-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2709,6 +2709,58 @@
    "biogl": "suinocultores que aquecem maternidades e creches com gás e buscam reduzir a pegada de carbono da carne exigida por frigoríficos e exportação",
    "aderencia": "Média",
    "id": "porkexpo-2027"
+  },
+  {
+   "nome": "Sergipe Oil & Gas 2026",
+   "tipo": "Feira",
+   "segmentos": [
+    "Industrial",
+    "Comercial"
+   ],
+   "temas": [
+    "Gás e energia",
+    "Descarbonização"
+   ],
+   "inicio": "2026-07-29",
+   "fim": "2026-07-31",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "local": "Centro de Convenções AM Malls",
+   "preco": "Gratuito",
+   "gratuito": true,
+   "link": "https://www.sergipeoilgas.com.br/",
+   "organizador": "Sergipe Oil & Gas",
+   "lat": -10.95,
+   "lon": -37.07,
+   "biogl": "Cadeia de óleo e gás e distribuição de gás em Sergipe: o BioGL entra como opção de gás renovável certificado (ISCC PLUS) para indústrias e comércios atendidos por GLP.",
+   "aderencia": "Média",
+   "id": "sergipe-oil-&-gas-2026"
+  },
+  {
+   "nome": "Sergipe Oil & Gas 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Industrial",
+    "Comercial"
+   ],
+   "temas": [
+    "Gás e energia",
+    "Descarbonização"
+   ],
+   "inicio": "2027-07-28",
+   "fim": "2027-07-30",
+   "cidade": "Aracaju",
+   "uf": "SE",
+   "local": "Centro de Convenções AM Malls",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://www.sergipeoilgas.com.br/",
+   "organizador": "Sergipe Oil & Gas",
+   "lat": -10.95,
+   "lon": -37.07,
+   "biogl": "Cadeia de óleo e gás e distribuição de gás em Sergipe: o BioGL entra como opção de gás renovável certificado (ISCC PLUS) para indústrias e comércios atendidos por GLP.",
+   "aderencia": "Média",
+   "id": "sergipe-oil-&-gas-2027"
   }
  ]
 }
