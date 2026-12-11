@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-11T07:50:18-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-11T13:50:14-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2789,6 +2789,32 @@
    "lon": -46.63,
    "biogl": "projetistas e gestores de aquecimento de água e climatização em hotéis, hospitais e condomínios que podem trocar o GLP fóssil pelo BioGL certificado",
    "aderencia": "Média"
+  },
+  {
+   "nome": "Greener Summit 2027",
+   "tipo": "Summit",
+   "segmentos": [
+    "Industrial",
+    "Comercial"
+   ],
+   "temas": [
+    "Energia renovável",
+    "Descarbonização"
+   ],
+   "inicio": "2027-09-21",
+   "fim": "2027-09-22",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Amcham Business Center (R. da Paz, 1431)",
+   "preco": "Ingressos Plateia e VIP; consulte no site oficial",
+   "gratuito": false,
+   "link": "https://greenersummit.com.br",
+   "organizador": "Greener",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "CEOs e investidores da transição energética: oportunidade de mostrar o BioGL como molécula renovável certificada para quem ainda depende de gás na operação.",
+   "aderencia": "Média",
+   "id": "greener-summit-2027"
   }
  ]
 }
