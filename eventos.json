@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-13T07:55:44-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-13T13:50:19-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2869,6 +2869,33 @@
    "biogl": "lideranças do agro discutindo biocombustíveis: BioGL como gás renovável certificado para secagem, aquecimento e operações no campo",
    "aderencia": "Alta",
    "id": "forum-planeta-campo-2026"
+  },
+  {
+   "id": "conecta-biometano-sp-workshop-ribeirao-preto-2026",
+   "nome": "Workshop Conecta Biometano SP – Ribeirão Preto 2026",
+   "tipo": "Seminário",
+   "segmentos": [
+    "Industrial",
+    "Agronegócio"
+   ],
+   "temas": [
+    "Biogás e biometano",
+    "Descarbonização",
+    "Gás e energia"
+   ],
+   "inicio": "2026-10-15",
+   "fim": "2026-10-15",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "local": "Ribeirão Preto (local conforme Semil)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://semil.sp.gov.br/2026/10/semil-reune-setor-publico-e-privado-para-discutir-expansao-do-biogas-e-biometano-em-sp/",
+   "organizador": "Semil-SP (Subsecretaria de Energia e Mineração), com apoio de FIESP e CIESP Ribeirão Preto",
+   "lat": -21.18,
+   "lon": -47.81,
+   "biogl": "produtores de biogás e indústrias do interior paulista: BioGL como opção renovável certificada ISCC PLUS onde o biometano não chega por rede",
+   "aderencia": "Alta"
   }
  ]
 }
