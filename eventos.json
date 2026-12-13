@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-12T13:50:14-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-13T07:55:44-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2815,6 +2815,60 @@
    "biogl": "CEOs e investidores da transição energética: oportunidade de mostrar o BioGL como molécula renovável certificada para quem ainda depende de gás na operação.",
    "aderencia": "Média",
    "id": "greener-summit-2027"
+  },
+  {
+   "nome": "Fórum de Certificação de Biocombustíveis (IBP) 2026",
+   "tipo": "Fórum",
+   "segmentos": [
+    "Industrial",
+    "Agronegócio"
+   ],
+   "temas": [
+    "Biocombustíveis",
+    "ESG e certificação",
+    "Descarbonização"
+   ],
+   "inicio": "2026-12-08",
+   "fim": "2026-12-08",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "local": "Sede do IBP – Av. Almirante Barroso, 52, 26º andar, Centro",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.google.com/search?q=F%C3%B3rum+de+Certifica%C3%A7%C3%A3o+de+Biocombust%C3%ADveis+IBP+2026",
+   "organizador": "IBP – Instituto Brasileiro de Petróleo, Gás e Biocombustíveis",
+   "lat": -22.9,
+   "lon": -43.2,
+   "biogl": "debate de certificação e regulação de biocombustíveis: espaço direto para apresentar o BioGL com certificado ISCC PLUS",
+   "aderencia": "Alta",
+   "id": "forum-de-certificacao-de-biocombustiveis-ibp-2026"
+  },
+  {
+   "nome": "Fórum Planeta Campo 2026 – Além do Alimento: Biocombustíveis e a nova era do agro",
+   "tipo": "Fórum",
+   "segmentos": [
+    "Agronegócio",
+    "Industrial"
+   ],
+   "temas": [
+    "Biocombustíveis",
+    "Descarbonização",
+    "Energia renovável"
+   ],
+   "inicio": "2026-11-06",
+   "fim": "2026-11-06",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "São Paulo (local não divulgado; transmissão ao vivo pelo Canal Rural)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.canalrural.com.br/feiras-e-eventos/biocombustiveis-nova-fronteira-de-crescimento-do-agro-e-tema-do-forum-planeta-campo-2026/",
+   "organizador": "Canal Rural",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "lideranças do agro discutindo biocombustíveis: BioGL como gás renovável certificado para secagem, aquecimento e operações no campo",
+   "aderencia": "Alta",
+   "id": "forum-planeta-campo-2026"
   }
  ]
 }
