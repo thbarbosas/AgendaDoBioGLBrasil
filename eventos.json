@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-14T07:50:21-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-20T17:58:00-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
  },
@@ -2508,15 +2508,14 @@
     "Biogás e biometano",
     "Descarbonização"
    ],
-   "inicio": "2027-02-01",
-   "fim": "2027-02-28",
-   "dataAprox": "Data exata de 2027 ainda não divulgada. A eixos anunciou a edição para fevereiro, na Faria Lima, em São Paulo",
+   "inicio": "2027-02-23",
+   "fim": "2027-02-23",
    "cidade": "São Paulo",
    "uf": "SP",
-   "local": "Região da Faria Lima (local a confirmar)",
+   "local": "Trio SP Hall, Vila Nova Conceição",
    "preco": "Consulte no site oficial",
    "gratuito": false,
-   "link": "https://eixos.com.br/gas-week/",
+   "link": "https://eixos.com.br/gas-week-2027/",
    "organizador": "Agência eixos",
    "lat": -23.5505,
    "lon": -46.6333,
