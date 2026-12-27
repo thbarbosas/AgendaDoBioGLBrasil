@@ -1,6 +1,6 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-20T17:58:00-03:00",
+  "atualizadoEm": "2026-12-27T17:55:00-03:00",
   "turno": "tarde",
   "agenda": "Atualização automática às 7h49 e às 13h49 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. Eventos com data a confirmar seguem o padrão das edições anteriores. Confirme sempre antes de se programar."
@@ -2895,6 +2895,33 @@
    "lon": -47.81,
    "biogl": "produtores de biogás e indústrias do interior paulista: BioGL como opção renovável certificada ISCC PLUS onde o biometano não chega por rede",
    "aderencia": "Alta"
+  },
+  {
+   "nome": "EcoFusion Expo 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Comercial",
+    "Industrial"
+   ],
+   "temas": [
+    "ESG e certificação",
+    "Descarbonização",
+    "Resíduos e economia circular"
+   ],
+   "inicio": "2027-05-05",
+   "fim": "2027-05-07",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Expo Center Norte",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://ecofusionexpo.com/",
+   "organizador": "Consulte no site oficial",
+   "lat": -23.55,
+   "lon": -46.63,
+   "biogl": "gestores ambientais e de ESG da indústria que buscam reduzir emissões com combustível renovável certificado ISCC PLUS",
+   "aderencia": "Média",
+   "id": "ecofusion-expo-2027"
   }
  ]
 }
